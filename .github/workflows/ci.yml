@@ -4,6 +4,8 @@ on:
   pull_request:
   push:
     branches: [develop, main]
+  # Actions 화면에서 수동으로 다시 실행할 수 있게 한다.
+  workflow_dispatch:
 
 permissions:
   contents: read
